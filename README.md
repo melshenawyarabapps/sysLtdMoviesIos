@@ -50,7 +50,7 @@ This project is part of a three-repository solution:
 | Platform | Repository |
 |----------|------------|
 | **Flutter Module** | [sys_ltd_movies_flutter](https://github.com/melshenawyarabapps/sys_ltd_movies_flutter.git) |
-| **iOS App** | [sys_ltd_movies_ios](https://github.com/melshenawyarabapps/sys_ltd_movies_ios.git) |
+| **iOS App** | [sysLtdMoviesIos](https://github.com/melshenawyarabapps/sysLtdMoviesIos.git) |
 | **Android App** | [sys_ltd_movies_android](https://github.com/melshenawyarabapps/sys_ltd_movies_android.git) |
 
 ## 🛠️ Requirements
@@ -73,7 +73,7 @@ mkdir SysLtdMovies && cd SysLtdMovies
 
 # Clone all repos as siblings
 git clone https://github.com/melshenawyarabapps/sys_ltd_movies_flutter.git
-git clone https://github.com/melshenawyarabapps/sys_ltd_movies_ios.git
+git clone https://github.com/melshenawyarabapps/sysLtdMoviesIos.git
 git clone https://github.com/melshenawyarabapps/sys_ltd_movies_android.git
 ```
 
@@ -81,7 +81,7 @@ Your directory structure should look like:
 ```
 SysLtdMovies/
 ├── sys_ltd_movies_flutter/    # Flutter module
-├── sys_ltd_movies_ios/        # This iOS app
+├── sysLtdMoviesIos/        # This iOS app
 └── sys_ltd_movies_android/    # Android app
 ```
 
@@ -100,7 +100,7 @@ flutter build ios
 ### 3. Install CocoaPods Dependencies
 
 ```bash
-cd ../sys_ltd_movies_ios
+cd ../sysLtdMoviesIos
 
 # Install pods
 pod install
